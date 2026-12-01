@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>กิจกรรมและเกียรติบัตร | Portfolio ราเมศวร์ แซ่อั้ง</title>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Prompt','sans-serif']},colors:{pink:{50:'#fff7fa',100:'#ffe9f0',200:'#fed3e1',300:'#fcb1c9',400:'#f686a9',500:'#ea5f8a',600:'#d94675',700:'#b23461'}}}}}</script>
+</head>
+<body class="font-sans bg-pink-50 text-slate-700 min-h-screen flex flex-col">
+<!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-pink-100">
+<div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+<a href="index.html" class="font-semibold text-pink-600 text-lg">ราเมศวร์ แซ่อั้ง</a>
+<nav class="hidden md:flex gap-1"><a href="index.html" class="nav-link px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-pink-100" >หน้าแรก</a><a href="about.html" class="nav-link px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-pink-100" >ประวัติ</a><a href="projects.html" class="nav-link px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-pink-100" >ผลงาน</a><a href="activities.html" class="nav-link px-3 py-2 rounded-full text-sm bg-pink-200 text-pink-700 font-semibold" aria-current="page">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="nav-link px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-pink-100" >ติดต่อ</a></nav>
+<button id="menuBtn" class="md:hidden p-2 rounded-lg hover:bg-pink-100" aria-label="เปิดเมนู">☰</button>
+</div>
+<nav id="mobileMenu" class="hidden md:hidden px-4 pb-3 flex-col gap-1"><a href="index.html" class="nav-link px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-pink-100" >หน้าแรก</a><a href="about.html" class="nav-link px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-pink-100" >ประวัติ</a><a href="projects.html" class="nav-link px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-pink-100" >ผลงาน</a><a href="activities.html" class="nav-link px-3 py-2 rounded-full text-sm bg-pink-200 text-pink-700 font-semibold" aria-current="page">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="nav-link px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-pink-100" >ติดต่อ</a></nav>
+</header>
+<main class="flex-1">
+<section class="max-w-6xl mx-auto px-4 pt-12"><h1 class="text-3xl font-semibold text-slate-800">กิจกรรมและเกียรติบัตร</h1>
+<h2 class="mt-8 text-xl font-semibold text-slate-800">แกลเลอรีกิจกรรม</h2><p class="text-sm text-slate-500">คลิกที่รูปเพื่อขยาย</p>
+<div class="mt-4 grid sm:grid-cols-2 lg:grid-cols-3 gap-5"><figure class="relative group"><!-- เปลี่ยนเป็นรูปกิจกรรม: ค่ายวิชาการ ของคุณ: images/activity-1.jpg -->
+<img src="https://images.unsplash.com/photo-1523240795612?auto=format&fit=crop&w=800&q=80" alt="ค่ายวิชาการ" class="aspect-video w-full object-cover rounded-2xl cursor-zoom-in hover:opacity-90 transition" loading="lazy" data-lb><figcaption class="mt-2 text-sm text-slate-600">ค่ายวิชาการ</figcaption></figure><figure class="relative group"><!-- เปลี่ยนเป็นรูปกิจกรรม: ประชุมวางแผนโครงการ ของคุณ: images/activity-2.jpg -->
+<img src="https://images.unsplash.com/photo-1531482615713?auto=format&fit=crop&w=800&q=80" alt="ประชุมวางแผนโครงการ" class="aspect-video w-full object-cover rounded-2xl cursor-zoom-in hover:opacity-90 transition" loading="lazy" data-lb><figcaption class="mt-2 text-sm text-slate-600">ประชุมวางแผนโครงการ</figcaption></figure><figure class="relative group"><!-- เปลี่ยนเป็นรูปกิจกรรม: กิจกรรมจิตอาสา ของคุณ: images/activity-3.jpg -->
+<img src="https://images.unsplash.com/photo-1559027615?auto=format&fit=crop&w=800&q=80" alt="กิจกรรมจิตอาสา" class="aspect-video w-full object-cover rounded-2xl cursor-zoom-in hover:opacity-90 transition" loading="lazy" data-lb><figcaption class="mt-2 text-sm text-slate-600">กิจกรรมจิตอาสา</figcaption></figure><figure class="relative group"><!-- เปลี่ยนเป็นรูปกิจกรรม: กิจกรรมกลุ่มเพื่อน ของคุณ: images/activity-4.jpg -->
+<img src="https://images.unsplash.com/photo-1529156069898?auto=format&fit=crop&w=800&q=80" alt="กิจกรรมกลุ่มเพื่อน" class="aspect-video w-full object-cover rounded-2xl cursor-zoom-in hover:opacity-90 transition" loading="lazy" data-lb><figcaption class="mt-2 text-sm text-slate-600">กิจกรรมกลุ่มเพื่อน</figcaption></figure><figure class="relative group"><!-- เปลี่ยนเป็นรูปกิจกรรม: กิจกรรมในห้องเรียน ของคุณ: images/activity-5.jpg -->
+<img src="https://images.unsplash.com/photo-1546410531?auto=format&fit=crop&w=800&q=80" alt="กิจกรรมในห้องเรียน" class="aspect-video w-full object-cover rounded-2xl cursor-zoom-in hover:opacity-90 transition" loading="lazy" data-lb><figcaption class="mt-2 text-sm text-slate-600">กิจกรรมในห้องเรียน</figcaption></figure><figure class="relative group"><!-- เปลี่ยนเป็นรูปกิจกรรม: พิธีมอบรางวัล ของคุณ: images/activity-6.jpg -->
+<img src="https://images.unsplash.com/photo-1523050854058?auto=format&fit=crop&w=800&q=80" alt="พิธีมอบรางวัล" class="aspect-video w-full object-cover rounded-2xl cursor-zoom-in hover:opacity-90 transition" loading="lazy" data-lb><figcaption class="mt-2 text-sm text-slate-600">พิธีมอบรางวัล</figcaption></figure></div>
+<h2 class="mt-14 text-xl font-semibold text-slate-800">เกียรติบัตร</h2><p class="text-sm text-slate-500">คลิกที่รูปเพื่อขยาย</p>
+<div class="mt-4 grid sm:grid-cols-2 lg:grid-cols-3 gap-5"><figure class="bg-white p-3 rounded-2xl border border-pink-200"><!-- เปลี่ยนเป็นรูปเกียรติบัตร: เกียรติบัตรการประกวดโครงงาน ของคุณ: images/certificate-1.jpg -->
+<img src="https://images.unsplash.com/photo-1450101499163?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรการประกวดโครงงาน" class="aspect-[4/3] w-full object-cover rounded-xl cursor-zoom-in hover:opacity-90 transition" loading="lazy" data-lb><figcaption class="mt-2 text-sm text-center text-slate-600">เกียรติบัตรการประกวดโครงงาน</figcaption></figure><figure class="bg-white p-3 rounded-2xl border border-pink-200"><!-- เปลี่ยนเป็นรูปเกียรติบัตร: เกียรติบัตรค่ายวิชาการ ของคุณ: images/certificate-2.jpg -->
+<img src="https://images.unsplash.com/photo-1568667256549?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรค่ายวิชาการ" class="aspect-[4/3] w-full object-cover rounded-xl cursor-zoom-in hover:opacity-90 transition" loading="lazy" data-lb><figcaption class="mt-2 text-sm text-center text-slate-600">เกียรติบัตรค่ายวิชาการ</figcaption></figure><figure class="bg-white p-3 rounded-2xl border border-pink-200"><!-- เปลี่ยนเป็นรูปเกียรติบัตร: เกียรติบัตรการแข่งขันความรู้ ของคุณ: images/certificate-3.jpg -->
+<img src="https://images.unsplash.com/photo-1434030216411?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรการแข่งขันความรู้" class="aspect-[4/3] w-full object-cover rounded-xl cursor-zoom-in hover:opacity-90 transition" loading="lazy" data-lb><figcaption class="mt-2 text-sm text-center text-slate-600">เกียรติบัตรการแข่งขันความรู้</figcaption></figure><figure class="bg-white p-3 rounded-2xl border border-pink-200"><!-- เปลี่ยนเป็นรูปเกียรติบัตร: เกียรติบัตรการอ่าน ของคุณ: images/certificate-4.jpg -->
+<img src="https://images.unsplash.com/photo-1544717305?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรการอ่าน" class="aspect-[4/3] w-full object-cover rounded-xl cursor-zoom-in hover:opacity-90 transition" loading="lazy" data-lb><figcaption class="mt-2 text-sm text-center text-slate-600">เกียรติบัตรการอ่าน</figcaption></figure><figure class="bg-white p-3 rounded-2xl border border-pink-200"><!-- เปลี่ยนเป็นรูปเกียรติบัตร: เกียรติบัตรจิตอาสา ของคุณ: images/certificate-5.jpg -->
+<img src="https://images.unsplash.com/photo-1503676260728?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรจิตอาสา" class="aspect-[4/3] w-full object-cover rounded-xl cursor-zoom-in hover:opacity-90 transition" loading="lazy" data-lb><figcaption class="mt-2 text-sm text-center text-slate-600">เกียรติบัตรจิตอาสา</figcaption></figure><figure class="bg-white p-3 rounded-2xl border border-pink-200"><!-- เปลี่ยนเป็นรูปเกียรติบัตร: เกียรติบัตรผู้นำกิจกรรม ของคุณ: images/certificate-6.jpg -->
+<img src="https://images.unsplash.com/photo-1517048676732?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรผู้นำกิจกรรม" class="aspect-[4/3] w-full object-cover rounded-xl cursor-zoom-in hover:opacity-90 transition" loading="lazy" data-lb><figcaption class="mt-2 text-sm text-center text-slate-600">เกียรติบัตรผู้นำกิจกรรม</figcaption></figure></div></section>
+</main>
+<!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-white border-t border-pink-100 mt-16">
+<div class="max-w-6xl mx-auto px-4 py-8 text-center text-sm text-slate-500">
+<p class="font-medium text-pink-600">ราเมศวร์ แซ่อั้ง · โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา</p>
+<p class="mt-1">Portfolio สำหรับยื่นสมัครเข้ามหาวิทยาลัย (TCAS) · © 2026</p>
+</div>
+</footer>
+<!-- Lightbox -->
+<div id="lightbox" class="hidden fixed inset-0 z-50 bg-black/80 items-center justify-center p-4" role="dialog" aria-modal="true">
+<button id="lbClose" class="absolute top-4 right-5 text-white text-4xl" aria-label="ปิด">×</button>
+<img id="lbImg" src="" alt="" class="max-h-[90vh] max-w-full rounded-xl shadow-2xl">
+</div>
+<script>
+const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s);
+$('#menuBtn').onclick=()=>{const m=$('#mobileMenu');m.classList.toggle('hidden');m.classList.toggle('flex')};
+// รูปที่โหลดไม่ได้ จะแสดงภาพสำรองแทนรูปแตก
+$$('img').forEach(i=>i.addEventListener('error',()=>{if(!i.dataset.fb){i.dataset.fb=1;i.src='https://placehold.co/800x600/fed3e1/b23461?text=Image'}}));
+// Lightbox: รูปที่มี data-lb จะคลิกขยายได้
+const lb=$('#lightbox');
+function openLB(src,alt){$('#lbImg').src=src;$('#lbImg').alt=alt||'';lb.classList.remove('hidden');lb.classList.add('flex')}
+function closeLB(){lb.classList.add('hidden');lb.classList.remove('flex')}
+$$('[data-lb]').forEach(i=>i.addEventListener('click',()=>openLB(i.src.replace(/w=\d+/,'w=1600'),i.alt)));
+lb.onclick=e=>{if(e.target!==$('#lbImg'))closeLB()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeLB();const m=$('#modal');if(m)m.classList.add('hidden')}});
+</script>
+</body>
+</html>

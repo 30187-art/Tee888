@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ผลงาน | Portfolio ราเมศวร์ แซ่อั้ง</title>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Prompt','sans-serif']},colors:{pink:{50:'#fff7fa',100:'#ffe9f0',200:'#fed3e1',300:'#fcb1c9',400:'#f686a9',500:'#ea5f8a',600:'#d94675',700:'#b23461'}}}}}</script>
+</head>
+<body class="font-sans bg-pink-50 text-slate-700 min-h-screen flex flex-col">
+<!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-pink-100">
+<div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+<a href="index.html" class="font-semibold text-pink-600 text-lg">ราเมศวร์ แซ่อั้ง</a>
+<nav class="hidden md:flex gap-1"><a href="index.html" class="nav-link px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-pink-100" >หน้าแรก</a><a href="about.html" class="nav-link px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-pink-100" >ประวัติ</a><a href="projects.html" class="nav-link px-3 py-2 rounded-full text-sm bg-pink-200 text-pink-700 font-semibold" aria-current="page">ผลงาน</a><a href="activities.html" class="nav-link px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-pink-100" >กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="nav-link px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-pink-100" >ติดต่อ</a></nav>
+<button id="menuBtn" class="md:hidden p-2 rounded-lg hover:bg-pink-100" aria-label="เปิดเมนู">☰</button>
+</div>
+<nav id="mobileMenu" class="hidden md:hidden px-4 pb-3 flex-col gap-1"><a href="index.html" class="nav-link px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-pink-100" >หน้าแรก</a><a href="about.html" class="nav-link px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-pink-100" >ประวัติ</a><a href="projects.html" class="nav-link px-3 py-2 rounded-full text-sm bg-pink-200 text-pink-700 font-semibold" aria-current="page">ผลงาน</a><a href="activities.html" class="nav-link px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-pink-100" >กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="nav-link px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-pink-100" >ติดต่อ</a></nav>
+</header>
+<main class="flex-1">
+<section class="max-w-6xl mx-auto px-4 pt-12">
+<h1 class="text-3xl font-semibold text-slate-800">ผลงานและโครงงาน</h1>
+<div class="mt-6 flex flex-wrap gap-2"><button class="flt px-5 py-2 rounded-full text-sm border border-pink-300 bg-pink-500 text-white" data-f="ทั้งหมด">ทั้งหมด</button><button class="flt px-5 py-2 rounded-full text-sm border border-pink-300 bg-white text-pink-600" data-f="วิชาการ">วิชาการ</button><button class="flt px-5 py-2 rounded-full text-sm border border-pink-300 bg-white text-pink-600" data-f="กิจกรรม/สร้างสรรค์">กิจกรรม/สร้างสรรค์</button></div>
+<div id="grid" class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6"><article class="proj bg-white rounded-3xl overflow-hidden border border-pink-100 flex flex-col" data-cat="วิชาการ">
+<!-- เปลี่ยนเป็นรูปหน้าปกผลงาน: หุ่นยนต์เก็บขยะอัตโนมัติ ของคุณ: images/project-1.jpg -->
+<img src="https://images.unsplash.com/photo-1581092160562?auto=format&fit=crop&w=&q=80" alt="หุ่นยนต์เก็บขยะอัตโนมัติ" class="aspect-video w-full object-cover" loading="lazy" >
+<div class="p-5 flex-1 flex flex-col"><span class="self-start text-xs text-pink-600 bg-pink-100 rounded-full px-3 py-1">วิชาการ</span>
+<h3 class="mt-3 font-semibold text-slate-800">หุ่นยนต์เก็บขยะอัตโนมัติ</h3><p class="text-sm text-slate-500 mt-1 flex-1">โครงงานวิทยาศาสตร์และวิศวกรรม</p>
+<button class="detail mt-4 inline-block px-6 py-3 rounded-full font-medium transition bg-white text-pink-600 border border-pink-300 hover:bg-pink-100 text-sm py-2" data-title="หุ่นยนต์เก็บขยะอัตโนมัติ" data-sub="โครงงานวิทยาศาสตร์และวิศวกรรม" data-desc="ออกแบบหุ่นยนต์ที่แยกขยะด้วยเซนเซอร์และบอร์ด Arduino ทดสอบแล้วแยกขยะได้แม่นยำ 90% เข้าร่วมประกวดโครงงานระดับจังหวัด">ดูรายละเอียด</button></div></article><article class="proj bg-white rounded-3xl overflow-hidden border border-pink-100 flex flex-col" data-cat="วิชาการ">
+<!-- เปลี่ยนเป็นรูปหน้าปกผลงาน: แอปจัดการเวลาอ่านหนังสือ ของคุณ: images/project-2.jpg -->
+<img src="https://images.unsplash.com/photo-1498050108023?auto=format&fit=crop&w=&q=80" alt="แอปจัดการเวลาอ่านหนังสือ" class="aspect-video w-full object-cover" loading="lazy" >
+<div class="p-5 flex-1 flex flex-col"><span class="self-start text-xs text-pink-600 bg-pink-100 rounded-full px-3 py-1">วิชาการ</span>
+<h3 class="mt-3 font-semibold text-slate-800">แอปจัดการเวลาอ่านหนังสือ</h3><p class="text-sm text-slate-500 mt-1 flex-1">โครงงานพัฒนาซอฟต์แวร์</p>
+<button class="detail mt-4 inline-block px-6 py-3 rounded-full font-medium transition bg-white text-pink-600 border border-pink-300 hover:bg-pink-100 text-sm py-2" data-title="แอปจัดการเวลาอ่านหนังสือ" data-sub="โครงงานพัฒนาซอฟต์แวร์" data-desc="พัฒนาเว็บแอปวางแผนการอ่านหนังสือสอบ พร้อมแจ้งเตือนและสรุปสถิติ ใช้ JavaScript และมีเพื่อนในห้องใช้งานจริง 40 คน">ดูรายละเอียด</button></div></article><article class="proj bg-white rounded-3xl overflow-hidden border border-pink-100 flex flex-col" data-cat="วิชาการ">
+<!-- เปลี่ยนเป็นรูปหน้าปกผลงาน: งานวิจัยพฤติกรรมการอ่านของนักเรียน ของคุณ: images/project-3.jpg -->
+<img src="https://images.unsplash.com/photo-1456513080510?auto=format&fit=crop&w=&q=80" alt="งานวิจัยพฤติกรรมการอ่านของนักเรียน" class="aspect-video w-full object-cover" loading="lazy" >
+<div class="p-5 flex-1 flex flex-col"><span class="self-start text-xs text-pink-600 bg-pink-100 rounded-full px-3 py-1">วิชาการ</span>
+<h3 class="mt-3 font-semibold text-slate-800">งานวิจัยพฤติกรรมการอ่านของนักเรียน</h3><p class="text-sm text-slate-500 mt-1 flex-1">รายงานวิจัยกลุ่มสาระภาษาไทย</p>
+<button class="detail mt-4 inline-block px-6 py-3 rounded-full font-medium transition bg-white text-pink-600 border border-pink-300 hover:bg-pink-100 text-sm py-2" data-title="งานวิจัยพฤติกรรมการอ่านของนักเรียน" data-sub="รายงานวิจัยกลุ่มสาระภาษาไทย" data-desc="สำรวจนักเรียน 200 คน วิเคราะห์ข้อมูลด้วยสถิติเบื้องต้น และนำเสนอผลในงานนิทรรศการวิชาการของโรงเรียน">ดูรายละเอียด</button></div></article><article class="proj bg-white rounded-3xl overflow-hidden border border-pink-100 flex flex-col" data-cat="กิจกรรม/สร้างสรรค์">
+<!-- เปลี่ยนเป็นรูปหน้าปกผลงาน: โปสเตอร์รณรงค์ลดโลกร้อน ของคุณ: images/project-4.jpg -->
+<img src="https://images.unsplash.com/photo-1513542789411?auto=format&fit=crop&w=&q=80" alt="โปสเตอร์รณรงค์ลดโลกร้อน" class="aspect-video w-full object-cover" loading="lazy" >
+<div class="p-5 flex-1 flex flex-col"><span class="self-start text-xs text-pink-600 bg-pink-100 rounded-full px-3 py-1">กิจกรรม/สร้างสรรค์</span>
+<h3 class="mt-3 font-semibold text-slate-800">โปสเตอร์รณรงค์ลดโลกร้อน</h3><p class="text-sm text-slate-500 mt-1 flex-1">งานออกแบบกราฟิก</p>
+<button class="detail mt-4 inline-block px-6 py-3 rounded-full font-medium transition bg-white text-pink-600 border border-pink-300 hover:bg-pink-100 text-sm py-2" data-title="โปสเตอร์รณรงค์ลดโลกร้อน" data-sub="งานออกแบบกราฟิก" data-desc="ออกแบบโปสเตอร์ชุด 3 แบบสำหรับกิจกรรมวันสิ่งแวดล้อม ได้รับรางวัลชมเชยระดับโรงเรียน">ดูรายละเอียด</button></div></article><article class="proj bg-white rounded-3xl overflow-hidden border border-pink-100 flex flex-col" data-cat="กิจกรรม/สร้างสรรค์">
+<!-- เปลี่ยนเป็นรูปหน้าปกผลงาน: โครงการจิตอาสาสอนน้อง ของคุณ: images/project-5.jpg -->
+<img src="https://images.unsplash.com/photo-1517048676732?auto=format&fit=crop&w=&q=80" alt="โครงการจิตอาสาสอนน้อง" class="aspect-video w-full object-cover" loading="lazy" >
+<div class="p-5 flex-1 flex flex-col"><span class="self-start text-xs text-pink-600 bg-pink-100 rounded-full px-3 py-1">กิจกรรม/สร้างสรรค์</span>
+<h3 class="mt-3 font-semibold text-slate-800">โครงการจิตอาสาสอนน้อง</h3><p class="text-sm text-slate-500 mt-1 flex-1">โครงการกิจกรรมเพื่อสังคม</p>
+<button class="detail mt-4 inline-block px-6 py-3 rounded-full font-medium transition bg-white text-pink-600 border border-pink-300 hover:bg-pink-100 text-sm py-2" data-title="โครงการจิตอาสาสอนน้อง" data-sub="โครงการกิจกรรมเพื่อสังคม" data-desc="เป็นหัวหน้าโครงการสอนวิชาพื้นฐานให้นักเรียนชั้นประถม 20 คน ตลอด 1 ภาคเรียน พร้อมสรุปผลการประเมิน">ดูรายละเอียด</button></div></article><article class="proj bg-white rounded-3xl overflow-hidden border border-pink-100 flex flex-col" data-cat="กิจกรรม/สร้างสรรค์">
+<!-- เปลี่ยนเป็นรูปหน้าปกผลงาน: สมุดบันทึกการเรียนรู้ตลอดปี ของคุณ: images/project-6.jpg -->
+<img src="https://images.unsplash.com/photo-1488190211105?auto=format&fit=crop&w=&q=80" alt="สมุดบันทึกการเรียนรู้ตลอดปี" class="aspect-video w-full object-cover" loading="lazy" >
+<div class="p-5 flex-1 flex flex-col"><span class="self-start text-xs text-pink-600 bg-pink-100 rounded-full px-3 py-1">กิจกรรม/สร้างสรรค์</span>
+<h3 class="mt-3 font-semibold text-slate-800">สมุดบันทึกการเรียนรู้ตลอดปี</h3><p class="text-sm text-slate-500 mt-1 flex-1">งานสร้างสรรค์ส่วนตัว</p>
+<button class="detail mt-4 inline-block px-6 py-3 rounded-full font-medium transition bg-white text-pink-600 border border-pink-300 hover:bg-pink-100 text-sm py-2" data-title="สมุดบันทึกการเรียนรู้ตลอดปี" data-sub="งานสร้างสรรค์ส่วนตัว" data-desc="บันทึกและสรุปความรู้จากการเรียนเป็นแผนภาพ ช่วยให้ผลการเรียนดีขึ้นและเป็นต้นแบบให้เพื่อนในห้อง">ดูรายละเอียด</button></div></article></div></section>
+<div id="modal" class="hidden fixed inset-0 z-50 bg-black/60 flex items-center justify-center p-4">
+<div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-auto relative">
+<button id="mClose" class="absolute top-3 right-4 z-10 bg-white/90 rounded-full w-9 h-9 text-2xl leading-none" aria-label="ปิด">×</button>
+<!-- รูปใน Modal ดึงจากรูปหน้าปกของการ์ดที่กด (ไม่ต้องแก้ตรงนี้) -->
+<img id="mImg" src="" alt="" class="aspect-video w-full object-cover">
+<div class="p-6"><h2 id="mTitle" class="text-xl font-semibold text-slate-800"></h2><p id="mSub" class="text-pink-600 text-sm mt-1"></p><p id="mDesc" class="mt-4 leading-relaxed"></p></div></div></div>
+<script>
+$$('.flt').forEach(b=>b.onclick=()=>{$$('.flt').forEach(x=>x.className='flt px-5 py-2 rounded-full text-sm border border-pink-300 bg-white text-pink-600');b.className='flt px-5 py-2 rounded-full text-sm border border-pink-300 bg-pink-500 text-white';$$('.proj').forEach(p=>p.classList.toggle('hidden',b.dataset.f!=='ทั้งหมด'&&p.dataset.cat!==b.dataset.f))});
+$$('.detail').forEach(b=>b.onclick=()=>{const im=b.closest('.proj').querySelector('img');$('#mImg').src=im.src.replace(/w=\d+/,'w=1400');$('#mImg').alt=im.alt;$('#mTitle').textContent=b.dataset.title;$('#mSub').textContent=b.dataset.sub;$('#mDesc').textContent=b.dataset.desc;$('#modal').classList.remove('hidden')});
+$('#mClose').onclick=()=>$('#modal').classList.add('hidden');
+$('#modal').onclick=e=>{if(e.target.id==='modal')e.target.classList.add('hidden')};
+</script>
+</main>
+<!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-white border-t border-pink-100 mt-16">
+<div class="max-w-6xl mx-auto px-4 py-8 text-center text-sm text-slate-500">
+<p class="font-medium text-pink-600">ราเมศวร์ แซ่อั้ง · โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา</p>
+<p class="mt-1">Portfolio สำหรับยื่นสมัครเข้ามหาวิทยาลัย (TCAS) · © 2026</p>
+</div>
+</footer>
+<!-- Lightbox -->
+<div id="lightbox" class="hidden fixed inset-0 z-50 bg-black/80 items-center justify-center p-4" role="dialog" aria-modal="true">
+<button id="lbClose" class="absolute top-4 right-5 text-white text-4xl" aria-label="ปิด">×</button>
+<img id="lbImg" src="" alt="" class="max-h-[90vh] max-w-full rounded-xl shadow-2xl">
+</div>
+<script>
+const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s);
+$('#menuBtn').onclick=()=>{const m=$('#mobileMenu');m.classList.toggle('hidden');m.classList.toggle('flex')};
+// รูปที่โหลดไม่ได้ จะแสดงภาพสำรองแทนรูปแตก
+$$('img').forEach(i=>i.addEventListener('error',()=>{if(!i.dataset.fb){i.dataset.fb=1;i.src='https://placehold.co/800x600/fed3e1/b23461?text=Image'}}));
+// Lightbox: รูปที่มี data-lb จะคลิกขยายได้
+const lb=$('#lightbox');
+function openLB(src,alt){$('#lbImg').src=src;$('#lbImg').alt=alt||'';lb.classList.remove('hidden');lb.classList.add('flex')}
+function closeLB(){lb.classList.add('hidden');lb.classList.remove('flex')}
+$$('[data-lb]').forEach(i=>i.addEventListener('click',()=>openLB(i.src.replace(/w=\d+/,'w=1600'),i.alt)));
+lb.onclick=e=>{if(e.target!==$('#lbImg'))closeLB()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeLB();const m=$('#modal');if(m)m.classList.add('hidden')}});
+</script>
+</body>
+</html>
